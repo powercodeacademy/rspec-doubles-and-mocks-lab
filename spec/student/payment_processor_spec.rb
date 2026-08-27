@@ -15,16 +15,5 @@ RSpec.describe 'PaymentProcessor' do
       .to have_received(:gateway)
     end
   end
-
-  #For each external dependency or key behavior of PaymentProcessor
-  #Write at least one spec
-  #Gatway(required) -- 
-  #expected to respond to charge(amount, account) and refund(amount, account)
-  #Logger(optional) --
-  #expected to respond to info(message) and error(message)
-  #
-  #replace paymentprocessors dependencies with doubles - instance_double, class_dpuble 
-  # Use allow(...).to receive(:method_name)
-  # - Use .with(...) to specify the exact arguments you expect these methods to be called with.
 end
 
